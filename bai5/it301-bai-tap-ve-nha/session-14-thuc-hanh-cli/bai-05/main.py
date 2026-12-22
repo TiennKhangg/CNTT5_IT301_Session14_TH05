@@ -22,8 +22,8 @@ def main():
         show_menu()
         choice = input("Chọn chức năng (1-5): ").strip()
         if choice == "1":
-            account_text = input("Nhập số tài khoản nhận: ")
-            amount_text = input("Nhập số tiền: ")
+            account_text = input("Tài khoản nhận: ")
+            amount_text = input("Số tiền: ")
             try:
                 print(check_transfer(index, account_text, amount_text))
             except ValueError as err:
